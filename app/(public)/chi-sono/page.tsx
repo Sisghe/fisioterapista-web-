@@ -11,10 +11,10 @@ export default function ChiSonoPage() {
       <Container className="prose prose-slate max-w-none">
         <h1>Chi sono</h1>
         <p>
-          Sono un fisioterapista specializzato in riabilitazione muscolo-scheletrica
-          e nel recupero funzionale post-infortunio. Lavoro con un approccio
-          scientifico e umano, guidando ogni persona in un percorso chiaro e
-          misurabile.
+          Sono Jacopo Mambrin, fisioterapista specializzato in riabilitazione
+          muscolo-scheletrica e nel recupero funzionale post-infortunio. Lavoro con
+          un approccio scientifico e umano, guidando ogni persona in un percorso
+          chiaro e misurabile.
         </p>
         <p>
           Credo nella collaborazione: ogni trattamento parte dall'ascolto,

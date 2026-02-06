@@ -24,7 +24,7 @@
     "clsx": "^2.1.1",
     "gray-matter": "^4.0.3",
     "next": "latest",
-    "next-auth": "^5.0.0",
+    "next-auth": "beta",
     "next-mdx-remote": "^5.0.0",
     "react": "latest",
     "react-dom": "latest",

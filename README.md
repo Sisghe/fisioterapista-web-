@@ -1,4 +1,4 @@
-# Sito web per fisioterapista
+# Salute e Innovazione — Sito web per fisioterapista
 
 Progetto Next.js (App Router) con area pubblica, richieste appuntamento, admin protetta, contenuti MDX e osservabilita'.
 
@@ -10,6 +10,10 @@ Progetto Next.js (App Router) con area pubblica, richieste appuntamento, admin p
 - Funzionalita' chiave: sito pubblico SEO-first, form richiesta appuntamento, area admin, notifiche email.
 - Privacy: minimizzazione dati, GDPR by design, logging essenziale, rate limiting.
 - Evoluzione: crescita incrementale, MDX per contenuti (servizi/blog) con possibile migrazione a CMS in futuro.
+
+## Identita' studio
+- Studio: **Salute e Innovazione**
+- Fisioterapista: **Jacopo Mambrin**
 
 ## Prerequisiti
 - Node.js 20+

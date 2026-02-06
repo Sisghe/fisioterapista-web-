@@ -1,9 +1,9 @@
 export const siteConfig = {
-  name: "Studio Fisioterapico Mambrin",
+  name: "Salute e Innovazione",
   description:
     "Percorsi di fisioterapia personalizzati, basati su evidenza clinica e attenzione alla persona.",
   url: process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000",
-  email: "info@studiofisioterapico.it",
+  email: "info@saluteinnovazione.it",
   phone: "+39 02 000000",
   address: "Via delle Magnolia 12",
   city: "Milano",

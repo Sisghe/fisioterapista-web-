@@ -1,6 +1,6 @@
-import Image from "next/image";
 import Link from "next/link";
 import { Container } from "@/components/container";
+import { NextParticleLogo } from "@/components/next-particle-logo";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader } from "@/components/ui/card";
 import { getAllServices } from "@/lib/mdx";
@@ -51,13 +51,20 @@ export default function HomePage() {
               </div>
             </div>
             <div className="relative flex items-center justify-center">
-              <Image
-                src="/hero.svg"
-                alt="Illustrazione fisioterapia"
-                width={420}
-                height={420}
-                className="h-auto w-full max-w-sm"
-                priority
+              <NextParticleLogo
+                src="/logo.png"
+                alt={`${siteConfig.name} logo`}
+                particleGap={2}
+                particleSize={1}
+                mouseForce={85}
+                noise={80}
+                gravity={0.05}
+                mouseRadius={220}
+                minLuminance={5}
+                minColorDistance={5}
+                useEdgeDetection={false}
+                maxSize={586}
+                className="w-full max-w-[586px]"
               />
             </div>
           </div>

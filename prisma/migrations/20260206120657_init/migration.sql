@@ -1,0 +1,9 @@
+-- AlterTable
+ALTER TABLE "AppointmentRequest" ALTER COLUMN "id" DROP DEFAULT,
+ALTER COLUMN "updatedAt" DROP DEFAULT;
+
+-- AlterTable
+ALTER TABLE "AuditLog" ALTER COLUMN "id" DROP DEFAULT;
+
+-- AlterTable
+ALTER TABLE "RequestNote" ALTER COLUMN "id" DROP DEFAULT;
