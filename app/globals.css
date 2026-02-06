@@ -1,0 +1,60 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+body {
+  @apply bg-sand-50 text-slate-900 antialiased;
+  font-family: var(--font-sans);
+}
+
+a {
+  @apply text-brand-700 hover:text-brand-900;
+}
+
+h1,
+h2,
+h3,
+.font-display {
+  font-family: var(--font-serif);
+}
+
+.section-pad {
+  @apply py-16 sm:py-20;
+}
+
+.page-hero {
+  @apply relative overflow-hidden rounded-3xl border border-sand-200 bg-white/70 p-8 shadow-soft sm:p-12;
+}
+
+.page-hero::before {
+  content: "";
+  position: absolute;
+  inset: -40% 0 auto;
+  height: 80%;
+  background: radial-gradient(circle at top, rgba(6, 182, 212, 0.18), transparent 60%);
+  z-index: 0;
+}
+
+.page-hero > * {
+  position: relative;
+  z-index: 1;
+}
+
+.animate-fade-up {
+  animation: fade-up 0.5s ease-out;
+}
+
+@keyframes fade-up {
+  0% {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
